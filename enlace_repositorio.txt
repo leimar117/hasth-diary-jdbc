@@ -1,0 +1,3 @@
+Repositorio Git del módulo JDBC Hasth-Diary (GA7-220501096-AA2-EV01):
+https://github.com/leimar117/hasth-diary-jdbc
+Autor: Leimar Yesid Soto Olaya (ADSO Ficha 3186598)
